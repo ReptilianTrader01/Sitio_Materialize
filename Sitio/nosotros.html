@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Nosotros - Granja Amanecer</title>
+
+    <!-- Materialize CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <!-- Íconos de Google -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- Optimización móvil -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  </head>
+
+  <body style="background: url('recursos/Permacultura.png') no-repeat center center fixed; background-size: cover;">
+    
+    <!-- Navbar -->
+    <nav class="green accent-4" style="height:200px; line-height:200px;">
+  <div class="nav-wrapper">
+    <a href="index.html" class="brand-logo" style="height:100px;">
+      <img src="recursos/Logo_Amanecer.png" alt="Logo Amanecer" style="height:200px; margin-left:10px; margin-top:-10px;">
+    </a>
+    <a href="#" data-target="mobile-demo" class="sidenav-trigger">
+      <i class="material-icons">menu</i>
+    </a>
+    <ul id="nav-mobile" class="right hide-on-med-and-down">
+      <li><a href="index.html" class="black-text" style="font-size:20px; font-weight:bold;">Inicio</a></li>
+      <li><a href="productos.html" class="black-text" style="font-size:20px; font-weight:bold;">Productos</a></li>
+      <li><a href="nosotros.html" class="black-text" style="font-size:20px; font-weight:bold;">Nosotros</a></li>
+      <li><a href="contacto.html" class="black-text" style="font-size:20px; font-weight:bold;">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+    <!-- Sidenav móvil -->
+    <ul class="sidenav" id="mobile-demo">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+
+    <!-- Texto centrado -->
+    <div class="container center-align" style="margin-top:60px;">
+      <h1 class="black-text">Sobre Nosotros</h1>
+      <h2 class="black-text">Conoce nuestra historia y valores</h2>
+    </div>
+
+    <!-- Cartas de misión, visión y valores -->
+    <div class="container" style="margin-top:40px;">
+      <div class="row">
+        <!-- Misión -->
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-content center-align">
+              <span class="card-title">Misión</span>
+              <p>Brindar productos frescos y de calidad, cultivados con respeto hacia la naturaleza y las personas.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Visión -->
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-content center-align">
+              <span class="card-title">Visión</span>
+              <p>Ser reconocidos como una granja líder en frescura y sostenibilidad, siempre cerca de nuestra comunidad.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Valores -->
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-content center-align">
+              <span class="card-title">Valores</span>
+              <p>Compromiso, honestidad, calidad y respeto por el medio ambiente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="page-footer grey darken-4" style="margin-top:400px;">
+      <div class="container">
+        <div class="row">
+          <div class="col l6 s12">
+            <h5 class="white-text">Granja Amanecer</h5>
+            <p class="grey-text text-lighten-4">Síguenos en nuestras redes sociales para conocer más sobre nuestros productos frescos y de calidad.</p>
+          </div>
+          <div class="col l4 offset-l2 s12">
+            <h5 class="white-text">Redes Sociales</h5>
+            <ul>
+              <li>
+                <a class="grey-text text-lighten-3" href="https://www.facebook.com" target="_blank">
+                  <i class="material-icons left">facebook</i> Facebook
+                </a>
+              </li>
+              <li>
+                <a class="grey-text text-lighten-3" href="https://www.instagram.com" target="_blank">
+                  <i class="material-icons left">photo_camera</i> Instagram
+                </a>
+              </li>
+              <li>
+                <a class="grey-text text-lighten-3" href="https://www.twitter.com" target="_blank">
+                  <i class="material-icons left">chat</i> Twitter
+                </a>
+              </li>
+              <li>
+                <a class="grey-text text-lighten-3" href="https://www.youtube.com" target="_blank">
+                  <i class="material-icons left">ondemand_video</i> YouTube
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-copyright">
+        <div class="container">
+          © 2026 Granja Amanecer
+        </div>
+      </div>
+    </footer>
+
+    <!-- Materialize JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+    <!-- Inicializar sidenav -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        var elems = document.querySelectorAll('.sidenav');
+        M.Sidenav.init(elems);
+      });
+    </script>
+  </body>
+</html>
